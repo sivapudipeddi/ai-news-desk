@@ -1,9 +1,9 @@
 name: Update AI News Desk
 on:
   workflow_dispatch: {}
-  # Remove the # on the next two lines to run every hour.
-  # schedule:
-  #   - cron: "17 * * * *"
+  # Runs every hour at 17 minutes past.
+  schedule:
+    - cron: "17 * * * *"
 permissions:
   contents: read
   pages: write
