@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI News Desk</title>
+<meta name="claude:search" content="An AI news brief for investors that sorts current artificial intelligence news into topic sections such as models, agents, robotics, chips, policy, research and funding. Readers scan a lead story and top stories, jump between sections, filter headlines by keyword and open each story's source. Clean white newspaper-style front page with large serif headlines, thin black rules and small touches of colour. Similar to a tech news aggregator or daily AI briefing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root,:root[data-theme=dark],:root[data-theme=light]{color-scheme:light;--bg:#fff;--ink:#111;--mute:#5b5f66;--rule:#e3e3e3;--red:#d0021b}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:64px}
+a{color:inherit;text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;outline:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.strip{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--mute);padding:14px 0 0}
+.mast{text-align:center;padding:6px 0 14px;border-bottom:4px double var(--ink)}
+.mast h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(52px,11vw,124px);line-height:1;margin:0;letter-spacing:-.02em}
+.mast h1 i{color:var(--red)}
+.mast p{margin:6px 0 0;color:var(--mute);font-size:15px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--ink)}
+.navrow{display:flex;gap:4px 20px;overflow-x:auto;padding:8px 0;align-items:center}
+.navrow a{flex:none;font-size:14px;font-weight:500;min-height:40px;display:inline-flex;align-items:center;gap:7px}
+.navrow a::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c)}
+.navrow a span{color:var(--mute);font-weight:400}
+#q{margin-left:auto;flex:0 1 220px;font:inherit;font-size:16px;padding:8px 2px;border:0;border-bottom:1px solid var(--ink);background:transparent;color:var(--ink);min-height:44px}
+#q:focus{outline:none;border-bottom:2px solid var(--red)}
+.serif{font-family:Newsreader,Georgia,serif}
+.lab{font-size:13px;font-weight:600;color:var(--c)}
+.meta{font-size:13px;color:var(--mute);margin-top:6px}
+.front{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:0 36px;padding:28px 0 8px}
+.lead{border-right:1px solid var(--rule);padding-right:36px}
+.lead h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(38px,5.4vw,64px);line-height:1.02;margin:8px 0 14px}
+.lead p{font-family:Newsreader,Georgia,serif;font-size:21px;line-height:1.45;margin:0;max-width:34ch}
+.side article{padding:14px 0;border-bottom:1px solid var(--rule)}
+.side article:first-child{padding-top:0}
+.side h3{font-family:Newsreader,Georgia,serif;font-weight:600;font-size:21px;line-height:1.2;margin:4px 0 4px}
+.side p{margin:0;font-size:15px;color:#2b2e33}
+section.sec{padding:30px 0 4px}
+.head{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;border-top:3px solid var(--ink);padding-top:10px;margin-bottom:6px}
+.head h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(34px,4.4vw,46px);line-height:1;margin:0}
+.head h2::after{content:".";color:var(--c)}
+.why{color:var(--mute);margin:0;font-size:15px;max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:0 32px;list-style:none;margin:8px 0 0;padding:0}
+.item{padding:16px 0;border-bottom:1px solid var(--rule)}
+.item a.h{font-family:Newsreader,Georgia,serif;font-weight:600;font-size:20px;line-height:1.22;display:block}
+.item p{margin:6px 0 0;font-size:15px;color:#2b2e33}
+.plan{border-top:4px double var(--ink);margin:44px 0 0;padding:22px 0 10px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:20px 36px}
+.plan h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(34px,4.4vw,46px);line-height:1.02;margin:0 0 10px}
+.plan .why{font-size:16px}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:10px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.steps li::before{counter-increment:s;content:counter(s);font-family:"Instrument Serif",Georgia,serif;font-size:36px;line-height:1;color:var(--red)}
+.badge{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);border:1px solid var(--rule);padding:1px 6px;margin-left:8px;vertical-align:1px}
+.wim{margin:6px 0 0;font-size:14px;color:var(--ink)}.wim b{color:var(--c)}
+.brief{padding:26px 0 6px;border-bottom:4px double var(--ink)}
+.brief .head{border-top:0;padding-top:0}
+.brief ol{list-style:none;counter-reset:b;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:0 36px}
+.brief li{display:grid;grid-template-columns:44px 1fr;gap:10px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.brief li::before{counter-increment:b;content:counter(b);font-family:"Instrument Serif",Georgia,serif;font-size:38px;line-height:1;color:var(--c)}
+.brief li a.h{font-family:Newsreader,Georgia,serif;font-weight:600;font-size:21px;line-height:1.22}
+.brief li p{margin:6px 0 0;font-size:16px}
+.more{font-family:"Instrument Serif",Georgia,serif;font-size:30px;margin:30px 0 0}
+.empty{color:var(--mute);display:none;padding:20px 0}
+footer{margin-top:36px;padding:14px 0 40px;color:var(--mute);font-size:13px;border-top:1px solid var(--ink)}
+.hide{display:none!important}
+@media(max-width:820px){.front,.plan{grid-template-columns:minmax(0,1fr)}.lead{border-right:0;padding-right:0;border-bottom:1px solid var(--rule);padding-bottom:20px;margin-bottom:16px}#q{margin-left:0}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<div class="wrap strip"><span id="today"></span><span id="note"></span></div>
+<header class="wrap mast"><h1>AI News <i>Desk</i></h1><p>The most important news in artificial intelligence, in fifteen minutes</p></header>
+<nav><div class="wrap navrow" id="nav"><input id="q" type="search" placeholder="Filter headlines" aria-label="Filter headlines"></div></nav>
+<main class="wrap">
+<section class="brief" id="read-first"><div class="head"><h2>Read this first</h2><p class="why" id="brief-why"></p></div><ol id="brief"></ol></section>
+<h2 class="more">Everything else, by topic</h2>
+<div id="secs"></div>
+<p class="empty" id="none">No headlines match that filter.</p>
+<section class="plan" id="how-it-works">
+<div><h2>How this page is made</h2><p class="why" id="howmeta"></p></div>
+<ol class="steps">
+<li><div><b>Collect.</b> A script reads free news feeds from AI labs, chip makers, tech news sites, analysts and research archives every hour.</div></li>
+<li><div><b>Merge and rank.</b> The same story from several outlets becomes one entry. Stories rank higher when more and better sources carry them, and fade as they age.</div></li>
+<li><div><b>Write.</b> Claude sorts each story into a section and writes the headline, a one-sentence summary and why it matters, using only what the sources say.</div></li>
+<li><div><b>Label.</b> Each story says whether it comes from the company itself, from several outlets or from a single outlet, so you can judge how firm it is.</div></li>
+</ol>
+</section>
+</main>
+<footer><div class="wrap" id="foot"></div></footer>
+<script>
+(async()=>{
+let D=/*__DATA__*/null;
+if(!D){try{D=await (await fetch('news.json',{cache:'no-store'})).json()}catch(err){document.getElementById('note').textContent='Could not load the news data.';return}}
+const e=s=>String(s??'').replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const S=Object.fromEntries(D.sections.map(s=>[s.key,s]));
+const fmt=iso=>new Date(iso).toLocaleDateString('en-GB',{day:'numeric',month:'short'});
+const gen=new Date(D.generated_at);
+document.getElementById('today').textContent=gen.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+document.getElementById('note').textContent=D.edition_note||('Updated '+gen.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'}));
+const okUrl=u=>/^https?:\/\//.test(u)?u:'#';
+const src=s=>s.sources.map(x=>`<a href="${e(okUrl(x.url))}" target="_blank" rel="noopener">${e(x.name)}</a>`).join(', ');
+const meta=s=>`<div class="meta">${src(s)} · ${e(fmt(s.published))}<span class="badge">${e(s.label)}</span></div>`;
+const head=(s,cls)=>`<a class="${cls||''}" href="${e(okUrl(s.sources[0].url))}" target="_blank" rel="noopener">${e(s.headline)}</a>`;
+const wim=s=>s.why_it_matters&&s.why_it_matters!=='Unclear yet'?`<p class="wim"><b>Why it matters:</b> ${e(s.why_it_matters)}</p>`:'';
+const st=D.stories.filter(s=>S[s.section]&&s.sources.length);
+const top=st.slice(0,10);
+document.getElementById('brief-why').textContent=`The ${top.length} stories that matter most right now, most important first. About ${Math.max(5,Math.round(top.length*1.2))} minutes to read; tap a headline for the full article.`;
+document.getElementById('brief').innerHTML=top.map(s=>`<li class="f" style="--c:${S[s.section].color}"><div><div class="lab">${e(S[s.section].name)}</div>${head(s,'h')}<p>${e(s.summary)}</p>${wim(s)}${meta(s)}</div></li>`).join('');
+const rest=st.slice(10);
+const used=D.sections.filter(v=>rest.some(s=>s.section===v.key));
+document.getElementById('secs').innerHTML=used.map(v=>`<section class="sec" id="${e(v.key)}" style="--c:${v.color}"><div class="head"><h2>${e(v.name)}</h2><p class="why">${e(v.why)}</p></div><ul class="grid">${rest.filter(s=>s.section===v.key).map(s=>`<li class="item f">${head(s,'h')}<p>${e(s.summary)}</p>${wim(s)}${meta(s)}</li>`).join('')}</ul></section>`).join('');
+const nav=document.getElementById('nav'),q=document.getElementById('q');
+nav.insertAdjacentHTML('afterbegin',`<a href="#read-first" style="--c:#d0021b">Read this first</a>`+used.map(v=>`<a href="#${e(v.key)}" style="--c:${v.color}">${e(v.name)} <span>${rest.filter(s=>s.section===v.key).length}</span></a>`).join('')+`<a href="#how-it-works" style="--c:#111">How it works</a>`);
+const ok=D.feeds.filter(f=>f.ok).length;
+document.getElementById('howmeta').textContent=`This edition holds ${st.length} stories from ${ok} of ${D.feeds.length} feeds, covering the last ${D.window_hours} hours. ${D.summaries_by==='Claude'?'Summaries were written by Claude from the source text.':''}`;
+document.getElementById('foot').textContent='Each headline links to its source. Figures are as the sources report them. Layout inspired by Robert Scoble\'s Aligned News.';
+q.addEventListener('input',()=>{const t=q.value.trim().toLowerCase();let any=0;document.querySelectorAll('.f').forEach(el=>{const m=!t||el.textContent.toLowerCase().includes(t);el.classList.toggle('hide',!m);if(m)any=1});document.querySelectorAll('section.sec').forEach(s=>s.classList.toggle('hide',!s.querySelector('.f:not(.hide)')));document.getElementById('none').style.display=any?'none':'block'});
+})();
+</script>
+</body>
+</html>

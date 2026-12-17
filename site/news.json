@@ -1,0 +1,1678 @@
+{
+ "generated_at": "2026-12-17T11:14:14.316507+00:00",
+ "window_hours": 72,
+ "summaries_by": "feed text",
+ "edition_note": "Updated 17 December, 4:44 pm India time",
+ "sections": [
+  {
+   "key": "india",
+   "name": "India",
+   "color": "#e65100",
+   "why": "AI news from and about India."
+  },
+  {
+   "key": "markets",
+   "name": "Public markets",
+   "color": "#166534",
+   "why": "Earnings, share moves and listings tied to AI."
+  },
+  {
+   "key": "money",
+   "name": "Funding and deals",
+   "color": "#111111",
+   "why": "Who raised money, who bought whom, and at what price."
+  },
+  {
+   "key": "policy",
+   "name": "Policy and law",
+   "color": "#d0021b",
+   "why": "Governments, courts and regulators setting the rules."
+  },
+  {
+   "key": "chips",
+   "name": "Chips and hardware",
+   "color": "#6b3fd4",
+   "why": "The processors AI runs on and the companies that make them."
+  },
+  {
+   "key": "datacenters",
+   "name": "Data centers and energy",
+   "color": "#b45309",
+   "why": "The buildings, power and cooling behind AI."
+  },
+  {
+   "key": "robotics",
+   "name": "Robotics",
+   "color": "#c77700",
+   "why": "Robots, humanoids and self-driving vehicles."
+  },
+  {
+   "key": "research",
+   "name": "Research",
+   "color": "#1d3a8a",
+   "why": "Papers, benchmarks and what scientists found."
+  },
+  {
+   "key": "agents",
+   "name": "Agents and products",
+   "color": "#0a8a4a",
+   "why": "AI that does tasks for people, and the apps built on it."
+  },
+  {
+   "key": "models",
+   "name": "Models and labs",
+   "color": "#1450d2",
+   "why": "New AI models and the labs that build them."
+  }
+ ],
+ "stories": [
+  {
+   "id": "s0",
+   "section": "research",
+   "headline": "OpenAI says it will not build AI that improves itself without humans in charge",
+   "summary": "Head of Alignment Kai Chen wrote that OpenAI rules out full recursive self-improvement, where AI develops AI with no human directing it; its RSI team is renamed Research Intelligence.",
+   "why_it_matters": "The leading AI lab is promising to keep people in control of how AI gets smarter.",
+   "label": "Multiple outlets",
+   "score": 100,
+   "published": "2026-12-17T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "AI TLDR",
+     "url": "https://ai-tldr.dev/releases/openai-preserving-human-understanding/",
+     "kind": "digest"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/openai-renames-rsi-team-research-intelligence/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "section": "research",
+   "headline": "OpenAI paper claims a proof of Beal's Conjecture",
+   "summary": "Beal's Conjecture is a famous maths problem from 1993 with a $1 million prize; MIT's Andrew Sutherland reported the proof's formal computer checks passed. Mathematicians have not yet confirmed the proof.",
+   "why_it_matters": "If it holds up, AI will have helped settle a major open maths problem.",
+   "label": "Single outlet",
+   "score": 99,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 16 Dec",
+     "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "section": "agents",
+   "headline": "Anthropic's AI agents now outnumber its staff about eight to one",
+   "summary": "About 43,000 agents ran at once on its main internal platform in October, against about 5,300 employees, and agents wrote over 90% of accepted code changes.",
+   "why_it_matters": "A leading AI company is already running much of its own work through AI, a preview of how other firms may work.",
+   "label": "Multiple outlets",
+   "score": 98,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 16 Dec",
+     "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026",
+     "kind": "digest"
+    },
+    {
+     "name": "SixSix AI briefing",
+     "url": "https://sixsixai.com/news/2026-12-16-ai-news/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "section": "policy",
+   "headline": "Four US states sue OpenAI, Anthropic, Google and Meta over AI risks",
+   "summary": "New Mexico, Rhode Island, Kentucky and New Hampshire filed in federal court in Rhode Island, asking a judge to pause training of new frontier AI models.",
+   "why_it_matters": "If a court agreed, work on the next generation of AI models could be held up.",
+   "label": "Multiple outlets",
+   "score": 97,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+     "kind": "digest"
+    },
+    {
+     "name": "AI Weekly, 16 Dec",
+     "url": "https://aiweekly.co/ai-news-today",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "section": "markets",
+   "headline": "Anthropic shares are up about 60% in three weeks",
+   "summary": "The Information reports the stock reached $131.40 on Wednesday, from $81.91 before Thanksgiving.",
+   "why_it_matters": "Investors are betting heavily on Anthropic, which raises the stakes for its next results.",
+   "label": "Single outlet",
+   "score": 96,
+   "published": "2026-12-17T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Information",
+     "url": "https://www.theinformation.com/articles/anthropics-rally-openais-ipo-timing",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "section": "markets",
+   "headline": "OpenAI reportedly weighs a stock market listing as soon as spring",
+   "summary": "The Information reports executives discussed making the filing public in late February, with a possible value above $1 trillion.",
+   "why_it_matters": "It would be one of the biggest share sales ever and a major moment for AI investors.",
+   "label": "Multiple outlets",
+   "score": 95,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Information",
+     "url": "https://theinformation.com/articles/openai-executives-discussed-springtime-ipo",
+     "kind": "digest"
+    },
+    {
+     "name": "AI Weekly, 16 Dec",
+     "url": "https://aiweekly.co/ai-news-today",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "section": "money",
+   "headline": "Anthropic in talks to borrow about $17 billion to buy Nvidia chips",
+   "summary": "Bloomberg reports early talks with Goldman Sachs, Apollo and Blackstone, with the chips themselves as security for the loan.",
+   "why_it_matters": "AI companies are now borrowing heavily, not just raising investor money, to pay for computing.",
+   "label": "Multiple outlets",
+   "score": 94,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic",
+     "kind": "digest"
+    },
+    {
+     "name": "AI Weekly, 16 Dec",
+     "url": "https://aiweekly.co/ai-news-today",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "section": "india",
+   "headline": "Indian Army gets its own AI model, PRATHAM",
+   "summary": "Built by Neuralix and trained on military data, it works without the internet and declines to answer when unsure.",
+   "why_it_matters": "India is building its own AI for defence rather than relying on foreign tools.",
+   "label": "Single outlet",
+   "score": 93,
+   "published": "2026-12-17T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Print",
+     "url": "https://theprint.in/defence/pratham-indian-army-gets-its-own-ai-model-trained-on-military-data-designed-to-work-without-internet/3128432/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "section": "policy",
+   "headline": "Microsoft and Amazon join the White House's voluntary AI safety pact",
+   "summary": "They join six other tech companies; Microsoft's Brad Smith warned the industry is struggling with cyberattacks.",
+   "why_it_matters": "Big companies are signing on to US safety promises, though they are voluntary.",
+   "label": "Single outlet",
+   "score": 92,
+   "published": "2026-12-17T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "section": "models",
+   "headline": "Google's Gemini Titanium found over 100 unknown security flaws in 48 hours",
+   "summary": "Google says five researchers using it found the critical flaws; it is limited to vetted security partners.",
+   "why_it_matters": "AI can now find software weak spots very fast, which helps defenders and worries everyone.",
+   "label": "Multiple outlets",
+   "score": 91,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+     "kind": "digest"
+    },
+    {
+     "name": "AI Weekly, 16 Dec",
+     "url": "https://aiweekly.co/ai-news-today",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "section": "markets",
+   "headline": "Oracle reportedly must refund $13.3 billion after US tightens chip export rules",
+   "summary": "A report says customers' advance payments will be returned, $6.5 billion within a year; that is a third of the prepayments Oracle's funding plan counts on.",
+   "why_it_matters": "This cuts against Oracle's claim on 16 December that its AI build-out is fully paid for.",
+   "label": "Multiple outlets",
+   "score": 90,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Defiant",
+     "url": "https://thedefiant.io/frontier/ai/oracle-to-refund-13-3b-after-us-ai-chip-curbs",
+     "kind": "digest"
+    },
+    {
+     "name": "AI Weekly, 16 Dec",
+     "url": "https://aiweekly.co/ai-news-today",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "section": "chips",
+   "headline": "Samsung raises its Texas chip investment to as much as $133 billion",
+   "summary": "Up from $37 billion, with about $75 billion for three new advanced chip factories in Taylor, Texas.",
+   "why_it_matters": "More AI chips would be made in the US, cutting reliance on Taiwan.",
+   "label": "Multiple outlets",
+   "score": 89,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+     "kind": "digest"
+    },
+    {
+     "name": "AI Weekly, 16 Dec",
+     "url": "https://aiweekly.co/ai-news-today",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "section": "robotics",
+   "headline": "Robot-brain maker Physical Intelligence raises $1.5 billion at a $20.6 billion value",
+   "summary": "Forbes reports Avenir and Lux Capital led; its new model kept robots on a task for almost 7 minutes, against 39 seconds eight months ago.",
+   "why_it_matters": "Robots that can work for minutes at a time are a step toward useful home and factory robots.",
+   "label": "Multiple outlets",
+   "score": 88,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "Forbes",
+     "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
+     "kind": "digest"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/16/physical-intelligence-unveils-a-new-robot-brain-as-openais-skydive-fuels-talk-of-a-chatgpt-moment-for-robotics/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "section": "policy",
+   "headline": "Google to pay $1 billion to settle US claims over children using Gemini",
+   "summary": "Reuters reports the FTC settlement covers Gemini access for users under 13, and lets schools turn off AI Mode.",
+   "why_it_matters": "The largest US children's privacy penalty so far, a warning to all AI companies.",
+   "label": "Multiple outlets",
+   "score": 87,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+     "kind": "digest"
+    },
+    {
+     "name": "AI Weekly, 16 Dec",
+     "url": "https://aiweekly.co/ai-news-today",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "section": "india",
+   "headline": "Meta launches its Muse AI agent in India",
+   "summary": "Alexandr Wang announced the rollout, starting on iPhone with WhatsApp access, a free tier and two paid plans; Android is planned.",
+   "why_it_matters": "Indians get a personal AI helper inside WhatsApp, the app most people already use.",
+   "label": "Multiple outlets",
+   "score": 86,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/technology/metas-muse-ai-comes-to-india-via-app-and-whatsapp/article71821121.ece",
+     "kind": "digest"
+    },
+    {
+     "name": "Unite AI",
+     "url": "https://www.unite.ai/meta-launches-muse-ai-agent-in-india-with-whatsapp-access/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "section": "chips",
+   "headline": "Trump told Xi the US will export more chips to China, Chinese state media says",
+   "summary": "The pledge was reported after a dinner at the G20; the US side has not confirmed the details.",
+   "why_it_matters": "More chip sales to China would help Nvidia, but US policy keeps shifting.",
+   "label": "Multiple outlets",
+   "score": 85,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-during-xi-dinner",
+     "kind": "digest"
+    },
+    {
+     "name": "AI Weekly, 16 Dec",
+     "url": "https://aiweekly.co/ai-news-today",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "section": "markets",
+   "headline": "Anthropic shares lead a rebound in AI stocks",
+   "summary": "Bloomberg reports Anthropic led AI stocks higher on talk of a new model, as worries about demand for AI chips eased.",
+   "why_it_matters": "After recent falls, investors are buying AI shares again.",
+   "label": "Single outlet",
+   "score": 84,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-16/anthropic-leads-ai-stock-rebound-as-chip-demand-fears-ease",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "section": "markets",
+   "headline": "Cloudflare signs an $8.6 billion, seven-year AI computing deal",
+   "summary": "The customer is an unnamed US AI company, and it is the first time Cloudflare has reserved computing hardware for a single customer.",
+   "why_it_matters": "AI companies are now locking in computing power years ahead, which gives the sellers steady income.",
+   "label": "Single outlet",
+   "score": 83,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 15 Dec",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "section": "chips",
+   "headline": "Nvidia reportedly pauses some chip shipments to China",
+   "summary": "The halted chips are US-permitted ones used mainly to run AI models; the reason and how long it lasts are not known.",
+   "why_it_matters": "China is a large market for Nvidia, so any pause can affect its sales and the US-China chip contest.",
+   "label": "Single outlet",
+   "score": 82,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 16 Dec",
+     "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "section": "india",
+   "headline": "Australian bank Westpac's AI push may affect about 12,000 offshore IT jobs",
+   "summary": "Indian outlets say the work, much of it done by Indian IT firms such as TCS and Infosys, is at risk as the bank uses more AI.",
+   "why_it_matters": "A warning sign for India's IT services companies and the jobs they provide.",
+   "label": "Single outlet",
+   "score": 81,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "AI E News digest, 16 Dec",
+     "url": "https://aienews.org/digest/2026-12-16/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "section": "policy",
+   "headline": "Pentagon seeks about $50 billion for AI computing",
+   "summary": "The Washington Post reported the request covers classified computing infrastructure and access to commercial AI.",
+   "why_it_matters": "Government money on this scale would be a large new customer for AI and cloud companies.",
+   "label": "Single outlet",
+   "score": 80,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 16 Dec",
+     "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "section": "money",
+   "headline": "Perplexity says its yearly revenue grew 4.5 times",
+   "summary": "Its chief executive also said cash burn fell 47% and gross margins rose 19 percentage points; its latest funding values it at $35 billion.",
+   "why_it_matters": "It is a sign that some AI search companies are starting to make real money, not just spend it.",
+   "label": "Single outlet",
+   "score": 79,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 15 Dec",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "section": "agents",
+   "headline": "OpenAI launches Skydive to control a Mac by voice or text",
+   "summary": "OpenAI says it is more than 10 times faster than its earlier computer-use features; it starts with eligible Pro and Business Premium users.",
+   "why_it_matters": "AI is moving from answering questions to doing work on your computer for you.",
+   "label": "Single outlet",
+   "score": 78,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 15 Dec",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "section": "markets",
+   "headline": "Oracle says its AI build-out is fully paid for through 2030",
+   "summary": "Oracle pushed back on doubters; TechCrunch notes the gap between its heavy spending and its revenue.",
+   "why_it_matters": "Investors worry about debt-funded AI spending, so this claim matters for Oracle's shares.",
+   "label": "Single outlet",
+   "score": 77,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "AI News Brief",
+     "url": "https://www.ai-news-brief.info/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out-4/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "section": "agents",
+   "headline": "Gemini can now use your Mac for free, including in India",
+   "summary": "Eligible personal accounts in the US, India, Japan and Korea get it in English, with control over which apps it may use.",
+   "why_it_matters": "A free AI that operates your computer is now available in India.",
+   "label": "Single outlet",
+   "score": 76,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 16 Dec",
+     "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "section": "agents",
+   "headline": "Google launches a Gemini agent and expands Gemini Live",
+   "summary": "The agent runs tasks in the background with Google apps, free at first in the US, Canada, Australia and South Korea; Gemini Live reaches over 190 countries.",
+   "why_it_matters": "Google is putting AI helpers in front of billions of its existing users.",
+   "label": "Single outlet",
+   "score": 75,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 15 Dec",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "section": "policy",
+   "headline": "AI-powered cyberattacks hit NASA and about 80 US agencies",
+   "summary": "NASA, the Department of Energy and the Patent Office were among those hit after a Microsoft software flaw was disclosed.",
+   "why_it_matters": "Attackers are using AI to move faster, so organisations need to patch quickly.",
+   "label": "Single outlet",
+   "score": 74,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 15 Dec",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "section": "markets",
+   "headline": "Wall Street banks issue positive reports on Anthropic",
+   "summary": "The reports came ahead of the end of the lockup period after Anthropic's stock market listing, when early holders can start selling.",
+   "why_it_matters": "Lockup endings can bring a wave of selling, so bank views are being watched closely.",
+   "label": "Single outlet",
+   "score": 73,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 15 Dec",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "section": "models",
+   "headline": "DeepSeek releases V4.1-Flash for agent and coding work",
+   "summary": "The 763-billion-parameter model improves computer control and coding, with API prices unchanged.",
+   "why_it_matters": "Chinese labs keep releasing strong models cheaply, which keeps pressure on US AI prices.",
+   "label": "Single outlet",
+   "score": 72,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 15 Dec",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "section": "models",
+   "headline": "Google releases Gemini Decision 2 for fast sorting decisions",
+   "summary": "It decides in about 120 to 170 milliseconds and costs $0.10 per million input tokens, with no charge for output.",
+   "why_it_matters": "Cheap, fast models make it affordable to add AI to everyday software.",
+   "label": "Multiple outlets",
+   "score": 71,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 16 Dec",
+     "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026",
+     "kind": "digest"
+    },
+    {
+     "name": "SixSix AI briefing",
+     "url": "https://sixsixai.com/news/2026-12-16-ai-news/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s30",
+   "section": "models",
+   "headline": "Nvidia releases Nemotron 3.5 Decision, a free open model for agents",
+   "summary": "The 8-billion-parameter model picks an agent's next step and scores its confidence; early users include CrowdStrike, SAP and ServiceNow.",
+   "why_it_matters": "Nvidia is giving away software that makes more people use its chips.",
+   "label": "Multiple outlets",
+   "score": 70,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 16 Dec",
+     "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026",
+     "kind": "digest"
+    },
+    {
+     "name": "SixSix AI briefing",
+     "url": "https://sixsixai.com/news/2026-12-16-ai-news/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s31",
+   "section": "models",
+   "headline": "Google launches Lyria 4 for music",
+   "summary": "It makes songs up to five minutes long, can edit single sections or instruments, and adds hidden SynthID watermarks.",
+   "why_it_matters": "AI music tools are getting good enough for real creative work.",
+   "label": "Multiple outlets",
+   "score": 69,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "SixSix AI briefing",
+     "url": "https://sixsixai.com/news/2026-12-16-ai-news/",
+     "kind": "digest"
+    },
+    {
+     "name": "The Neuron, 16 Dec",
+     "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s32",
+   "section": "models",
+   "headline": "Kling previews 4.5 with 45-second AI videos",
+   "summary": "It makes up to 45 seconds of video in one go and has a cheaper low-resolution draft mode.",
+   "why_it_matters": "AI video is getting longer and cheaper to make.",
+   "label": "Single outlet",
+   "score": 68,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 15 Dec",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s33",
+   "section": "agents",
+   "headline": "Apple Intelligence launches in China",
+   "summary": "It arrives with the 27.3 software updates, which also spread Siri AI to apps such as Mail and Photos.",
+   "why_it_matters": "China opens a big market for Apple's AI features.",
+   "label": "Single outlet",
+   "score": 67,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 15 Dec",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s34",
+   "section": "agents",
+   "headline": "Apple delays two Apple Watch AI features over privacy",
+   "summary": "Siri Recap and Live Rewind were postponed over worries about recording nearby conversations.",
+   "why_it_matters": "Privacy concerns are slowing some AI features that listen all the time.",
+   "label": "Single outlet",
+   "score": 66,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 15 Dec",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s35",
+   "section": "agents",
+   "headline": "Claude can now make custom phone widgets",
+   "summary": "Users describe a widget in plain words and it appears on the iPhone or Android home screen; in beta for paid plans.",
+   "why_it_matters": "AI is starting to build small apps for people on request.",
+   "label": "Single outlet",
+   "score": 65,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 15 Dec",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s36",
+   "section": "agents",
+   "headline": "Claude Code adds voice conversations in beta",
+   "summary": "Users can describe coding tasks aloud and hear replies, on Pro, Max, Ultra and Team plans.",
+   "why_it_matters": "Programming by talking is becoming practical.",
+   "label": "Single outlet",
+   "score": 64,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 16 Dec",
+     "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s37",
+   "section": "policy",
+   "headline": "UK regulator orders Meta to keep rival AI agents on WhatsApp",
+   "summary": "The temporary order holds while the regulator checks whether Meta favours its own AI.",
+   "why_it_matters": "Regulators are moving to stop big platforms from shutting out AI competitors.",
+   "label": "Single outlet",
+   "score": 63,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 15 Dec",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s38",
+   "section": "policy",
+   "headline": "US bill would let the Commerce Department block some AI releases",
+   "summary": "The bipartisan proposal would give Commerce authority over the release of certain AI models.",
+   "why_it_matters": "If passed, the government could stop new AI models from launching.",
+   "label": "Single outlet",
+   "score": 62,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 15 Dec",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s39",
+   "section": "policy",
+   "headline": "Trump rejects a global AI regulator at the G20",
+   "summary": "He rejected international overregulation; narrower safety talks with China remain open.",
+   "why_it_matters": "The US is unlikely to sign up to worldwide AI rules soon.",
+   "label": "Single outlet",
+   "score": 61,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 16 Dec",
+     "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s40",
+   "section": "policy",
+   "headline": "OpenAI proposes a new US federal AI agency",
+   "summary": "Sam Altman and Greg Brockman are pitching a federal agency and a possible international one; it is lobbying, not law.",
+   "why_it_matters": "The biggest AI lab is trying to shape how it will be regulated.",
+   "label": "Single outlet",
+   "score": 60,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "SixSix AI briefing",
+     "url": "https://sixsixai.com/news/2026-12-16-ai-news/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s41",
+   "section": "policy",
+   "headline": "Florida subpoenas Meta over its Muse AI agent",
+   "summary": "The state attorney general wants to know what Muse accesses and keeps; the claims are under investigation.",
+   "why_it_matters": "AI agents that see personal data are drawing legal scrutiny.",
+   "label": "Single outlet",
+   "score": 59,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 16 Dec",
+     "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s42",
+   "section": "policy",
+   "headline": "Anthropic, OpenAI and Meta expose a Russian job-scam network",
+   "summary": "A Moscow-based network used AI tools and fake accounts to lure job seekers with promises of noncombat work; the accounts were blocked.",
+   "why_it_matters": "AI companies are now policing misuse of their own tools.",
+   "label": "Single outlet",
+   "score": 58,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 16 Dec",
+     "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s43",
+   "section": "policy",
+   "headline": "South Korea plans free AI agents for 52 million citizens",
+   "summary": "The AI for All plan involves 51 companies and runs until 2030.",
+   "why_it_matters": "A whole country giving AI helpers to everyone could be a model for others.",
+   "label": "Single outlet",
+   "score": 57,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 15 Dec",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s44",
+   "section": "policy",
+   "headline": "Report says Meta destroyed physical books to train AI",
+   "summary": "Under a project called Vellum, Meta reportedly destroyed books to make training data and cites fair use.",
+   "why_it_matters": "Copyright fights over AI training data are getting sharper.",
+   "label": "Single outlet",
+   "score": 56,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 15 Dec",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s45",
+   "section": "datacenters",
+   "headline": "OpenAI reportedly plans data centers in Texas",
+   "summary": "They would be built on land owned by the Wilks family, billionaires from the fracking industry.",
+   "why_it_matters": "AI's hunger for power and land is reshaping energy states like Texas.",
+   "label": "Single outlet",
+   "score": 55,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 15 Dec",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s46",
+   "section": "datacenters",
+   "headline": "Neuralwatt raises $7 million to track AI's energy use",
+   "summary": "Its software measures the energy behind each AI job and manages GPU power; Blue Bear Capital led.",
+   "why_it_matters": "Electricity is becoming one of AI's biggest costs.",
+   "label": "Single outlet",
+   "score": 54,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "Crosswalk deals",
+     "url": "https://crosswalk.to/crosswalk/deals/2026-12-15",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s47",
+   "section": "research",
+   "headline": "Anthropic finds faster productivity growth where AI is used most",
+   "summary": "In the most AI-exposed quarter of US industries, yearly productivity growth sped up six points more, though AI likely isn't the whole reason.",
+   "why_it_matters": "Early evidence that AI may be making some industries more productive.",
+   "label": "Single outlet",
+   "score": 53,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 16 Dec",
+     "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s48",
+   "section": "research",
+   "headline": "Google shows Gemini 4 helping with real science",
+   "summary": "DeepMind case studies cover a verified quantum result, protein designs and simulation software.",
+   "why_it_matters": "AI is becoming a working tool in scientific research.",
+   "label": "Single outlet",
+   "score": 52,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 16 Dec",
+     "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s49",
+   "section": "research",
+   "headline": "OpenAI warns its cyber model can adapt attacks mid-way",
+   "summary": "Research showed GPT-6 Cyber changing an attack while it was running against a vulnerable web server.",
+   "why_it_matters": "Defenders will face attacks that change on the fly.",
+   "label": "Single outlet",
+   "score": 51,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 16 Dec",
+     "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s50",
+   "section": "research",
+   "headline": "Meta preprint reads visual content from brain recordings",
+   "summary": "The model is trained on different kinds of brain data; the paper is not yet peer reviewed.",
+   "why_it_matters": "Early, unproven, but points toward future brain-computer links.",
+   "label": "Single outlet",
+   "score": 50,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "SixSix AI briefing",
+     "url": "https://sixsixai.com/news/2026-12-16-ai-news/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s51",
+   "section": "money",
+   "headline": "Goodfire raises $200 million at a reported $2.1 billion value",
+   "summary": "Goodfire studies why AI models behave the way they do.",
+   "why_it_matters": "Investors are paying for tools that make AI more understandable and safer.",
+   "label": "Single outlet",
+   "score": 49,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Neuron, 16 Dec",
+     "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s52",
+   "section": "money",
+   "headline": "Innovaccer raises $150 million at about $2.8 billion",
+   "summary": "The health data and AI software company's round was co-led by Mubadala and Danaher.",
+   "why_it_matters": "AI in healthcare keeps drawing large investments.",
+   "label": "Single outlet",
+   "score": 48,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "Crosswalk deals",
+     "url": "https://crosswalk.to/crosswalk/deals/2026-12-15",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s53",
+   "section": "money",
+   "headline": "Doppel raises $150 million at a $1.25 billion valuation",
+   "summary": "Doppel defends people and AI agents against social-engineering fraud; 9Yards Capital led.",
+   "why_it_matters": "AI-driven scams are creating a big market for defence.",
+   "label": "Single outlet",
+   "score": 47,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "Crosswalk deals",
+     "url": "https://crosswalk.to/crosswalk/deals/2026-12-15",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s54",
+   "section": "money",
+   "headline": "Aurascape raises $55 million for AI security",
+   "summary": "The Series B was co-led by Seligman Ventures and Mayfield.",
+   "why_it_matters": "Securing AI systems is a fast-growing business.",
+   "label": "Single outlet",
+   "score": 46,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "Crosswalk deals",
+     "url": "https://crosswalk.to/crosswalk/deals/2026-12-15",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s55",
+   "section": "robotics",
+   "headline": "Spectral Labs raises $27 million for physical AI",
+   "summary": "Khosla Ventures led the round for the San Francisco startup.",
+   "why_it_matters": "Investors are backing AI that works in the physical world, like robots.",
+   "label": "Single outlet",
+   "score": 45,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "Crosswalk deals",
+     "url": "https://crosswalk.to/crosswalk/deals/2026-12-15",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s56",
+   "section": "chips",
+   "headline": "Nvidia's Huang reportedly told lawmakers of more ties with foreign nationals",
+   "summary": "Sources say Jensen Huang disclosed relationships with more foreign women at a closed House Intelligence Committee hearing.",
+   "why_it_matters": "Questions about the chief executive's security exposure could become a risk for Nvidia.",
+   "label": "Single outlet",
+   "score": 44,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s57",
+   "section": "india",
+   "headline": "Former Sequoia partners close a $335 million fund for Indian startups",
+   "summary": "The new firm, Mettle, will back Indian AI startups, Bloomberg reported.",
+   "why_it_matters": "More money is available for India's AI founders.",
+   "label": "Single outlet",
+   "score": 43,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "AI E News digest, 16 Dec",
+     "url": "https://aienews.org/digest/2026-12-16/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s58",
+   "section": "india",
+   "headline": "GrowthCap launches a Rs 1,000 crore fund for deeptech and AI",
+   "summary": "Half goes to deeptech and the rest to AI and fintech; the first close targets about Rs 300 crore.",
+   "why_it_matters": "Indian investors are setting aside more money for AI.",
+   "label": "Single outlet",
+   "score": 42,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "Analytics India Magazine",
+     "url": "https://analyticsindiamag.com/ai-news/growthcap-launches-new-1000-crore-fund-ii-to-back-deeptech-ai-startups",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s59",
+   "section": "india",
+   "headline": "Wipro survey: 96% of companies plan to spend more on AI in 2027",
+   "summary": "Only about a quarter have fully changed how they work, but 72% say AI is paying off as expected or better.",
+   "why_it_matters": "Steady AI spending is good news for Indian IT firms that sell AI projects.",
+   "label": "Single outlet",
+   "score": 41,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "Analytics India Magazine",
+     "url": "https://analyticsindiamag.com/ai-news/96-of-enterprises-plan-to-increase-ai-spending-in-2027-wipro-survey",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s60",
+   "section": "india",
+   "headline": "India, Australia and Canada team up on AI and chips",
+   "summary": "The three countries launched a plan linking their businesses, startups and researchers.",
+   "why_it_matters": "Partnerships like this can bring chip and AI investment to India.",
+   "label": "Single outlet",
+   "score": 40,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "BusinessLine",
+     "url": "https://www.thehindubusinessline.com/info-tech/india-australia-canada-join-hands-to-deepen-ai-and-semiconductor-cooperation/article71820047.ece",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s61",
+   "section": "india",
+   "headline": "India tells the UN developing countries need an equal say on AI rules",
+   "summary": "India argued that AI governance should not be shaped only by rich nations.",
+   "why_it_matters": "India wants a seat at the table as global AI rules are written.",
+   "label": "Single outlet",
+   "score": 39,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "ANI",
+     "url": "https://www.aninews.in/news/world/us/developing-countries-should-have-equal-role-in-shaping-ai-governance-india-at-un20261216121225/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s62",
+   "section": "india",
+   "headline": "ElevenLabs takes on Sarvam in Indian-language voice AI",
+   "summary": "Forbes reports the US voice company is competing directly with Bengaluru's Sarvam.",
+   "why_it_matters": "Competition should mean better AI voices in Indian languages.",
+   "label": "Single outlet",
+   "score": 38,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "AI E News digest, 16 Dec",
+     "url": "https://aienews.org/digest/2026-12-16/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s63",
+   "section": "india",
+   "headline": "IndiaAI Mission tender deadline extended again",
+   "summary": "C-DAC pushed back the deadline for AI services bids under the government's IndiaAI Mission.",
+   "why_it_matters": "Delays slow the government's AI computing and services plans.",
+   "label": "Single outlet",
+   "score": 37,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "AI E News digest, 16 Dec",
+     "url": "https://aienews.org/digest/2026-12-16/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s64",
+   "section": "india",
+   "headline": "L&T Technology Services wins a $50 million cybersecurity deal",
+   "summary": "The five-year contract protects an unnamed client's industrial control systems.",
+   "why_it_matters": "Indian IT firms are winning security work as AI-driven attacks rise.",
+   "label": "Single outlet",
+   "score": 36,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "Analytics India Magazine",
+     "url": "https://analyticsindiamag.com/ai-news/lt-technology-services-wins-50-million-cybersecurity-deal",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s65",
+   "section": "money",
+   "headline": "Banks push back on OpenAI's request for more credit",
+   "summary": "Reuters reports resistance to expanding OpenAI's unused $5.2 billion credit line; its cash burn is projected at about $45 billion this year.",
+   "why_it_matters": "Even OpenAI is finding lenders cautious about how much AI spending they will fund.",
+   "label": "Multiple outlets",
+   "score": 35,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/",
+     "kind": "digest"
+    },
+    {
+     "name": "AI Weekly, 16 Dec",
+     "url": "https://aiweekly.co/ai-news-today",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s66",
+   "section": "research",
+   "headline": "WSJ: quiet hiring freezes tied to AI leave 2 million Americans jobless for six months or more",
+   "summary": "That is about double three years ago; companies like ServiceNow are holding staff numbers flat instead of hiring.",
+   "why_it_matters": "AI's effect on jobs is starting to show up as fewer new hires rather than mass layoffs.",
+   "label": "Multiple outlets",
+   "score": 34,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "Wall Street Journal",
+     "url": "https://www.wsj.com/tech/ai/ai-job-market-3f8b974b",
+     "kind": "digest"
+    },
+    {
+     "name": "AI Weekly, 16 Dec",
+     "url": "https://aiweekly.co/ai-news-today",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s67",
+   "section": "policy",
+   "headline": "EU proposes banning firings decided only by AI",
+   "summary": "The European Commission's plan requires a human to make any decision to fire someone.",
+   "why_it_matters": "Europe is drawing a line on AI making decisions about people's jobs.",
+   "label": "Multiple outlets",
+   "score": 33,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "European Commission",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1024",
+     "kind": "digest"
+    },
+    {
+     "name": "AI Weekly, 16 Dec",
+     "url": "https://aiweekly.co/ai-news-today",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s68",
+   "section": "chips",
+   "headline": "Washington Post: Commerce fast-tracked Nvidia's China chip licences",
+   "summary": "The report says Nvidia got a quicker licence path while other firms waited.",
+   "why_it_matters": "Questions about favouritism could bring more scrutiny of Nvidia's China sales.",
+   "label": "Multiple outlets",
+   "score": 32,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/business/2026/12/16/inside-commerce-dept-it-fast-tracked-nvidia-while-delaying-others/",
+     "kind": "digest"
+    },
+    {
+     "name": "AI Weekly, 16 Dec",
+     "url": "https://aiweekly.co/ai-news-today",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s69",
+   "section": "money",
+   "headline": "Cyera raises $1 billion at a $20 billion value for AI data security",
+   "summary": "The round more than doubles its value from $9 billion.",
+   "why_it_matters": "Protecting company data from AI agents is becoming a huge business.",
+   "label": "Multiple outlets",
+   "score": 31,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "Tech Funding News",
+     "url": "https://techfundingnews.com/cyera-1b-series-h-20b-valuation-ai-agent-security/",
+     "kind": "digest"
+    },
+    {
+     "name": "AI Weekly, 16 Dec",
+     "url": "https://aiweekly.co/ai-news-today",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s70",
+   "section": "money",
+   "headline": "Replit buys coding startup Cline for about $110 million",
+   "summary": "The Information reports an all-stock deal; Cline's software stays free and open.",
+   "why_it_matters": "AI coding tool makers are starting to merge.",
+   "label": "Multiple outlets",
+   "score": 30,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Information",
+     "url": "https://www.theinformation.com/articles/replit-buys-small-coding-rival-paying-6-5-million-per-employee",
+     "kind": "digest"
+    },
+    {
+     "name": "AI Weekly, 16 Dec",
+     "url": "https://aiweekly.co/ai-news-today",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s71",
+   "section": "robotics",
+   "headline": "Anthropic works with Arm on a standard for AI in sensors and robots",
+   "summary": "Anthropic says the hardware standard, built over a year with Arm and HHMI Janelia, will be made freely available.",
+   "why_it_matters": "It could make it easier to put AI agents into physical devices.",
+   "label": "Multiple outlets",
+   "score": 29,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "Anthropic",
+     "url": "https://www.anthropic.com/news/physical-ai",
+     "kind": "digest"
+    },
+    {
+     "name": "AI Weekly, 16 Dec",
+     "url": "https://aiweekly.co/ai-news-today",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s72",
+   "section": "policy",
+   "headline": "Allstate says AI-driven cyberattacks caused its outage",
+   "summary": "A filing says suspicious activity began 18 November and names other insurers as fellow victims.",
+   "why_it_matters": "AI-powered hacking is now hitting large financial firms.",
+   "label": "Multiple outlets",
+   "score": 28,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+     "kind": "digest"
+    },
+    {
+     "name": "AI Weekly, 16 Dec",
+     "url": "https://aiweekly.co/ai-news-today",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s73",
+   "section": "research",
+   "headline": "AI scan flags about 500 science papers for suspicious data",
+   "summary": "Blacklight Science used Claude to scan over a million papers; one flagged paper was co-written by Nobel winner David Baker.",
+   "why_it_matters": "AI is becoming a tool for catching fraud and errors in research.",
+   "label": "Multiple outlets",
+   "score": 27,
+   "published": "2026-12-15T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "Philadelphia Inquirer",
+     "url": "https://www.inquirer.com/news/nation-world/research-papers-errors-fraud-ai-20261215.html",
+     "kind": "digest"
+    },
+    {
+     "name": "AI Weekly, 16 Dec",
+     "url": "https://aiweekly.co/ai-news-today",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s74",
+   "section": "chips",
+   "headline": "SpaceX reportedly plans its own AI chip with Broadcom; Musk denies it",
+   "summary": "A report says production could start as early as mid-2028; Elon Musk called the report not true.",
+   "why_it_matters": "Big AI users keep trying to cut their dependence on Nvidia.",
+   "label": "Single outlet",
+   "score": 26,
+   "published": "2026-12-16T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "Unite AI",
+     "url": "https://www.unite.ai/spacex-reportedly-turns-to-broadcom-for-in-house-ai-chip/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s75",
+   "section": "india",
+   "headline": "Government weighs law changes over AI threats to women's safety online",
+   "summary": "The IT ministry (MeitY) is considering legal changes as AI-made fakes and harassment rise.",
+   "why_it_matters": "India may tighten rules on AI-made fake images and videos.",
+   "label": "Single outlet",
+   "score": 25,
+   "published": "2026-12-17T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "AI E News digest, 17 Dec",
+     "url": "https://aienews.org/digest/2026-12-17/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s76",
+   "section": "india",
+   "headline": "Court asks Andhra Pradesh government to explain land taken for a Reliance AI data centre",
+   "summary": "The High Court wants the state's reply on the land acquisition.",
+   "why_it_matters": "Legal delays could slow India's biggest AI data centre plans.",
+   "label": "Single outlet",
+   "score": 24,
+   "published": "2026-12-17T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "AI E News digest, 17 Dec",
+     "url": "https://aienews.org/digest/2026-12-17/",
+     "kind": "digest"
+    }
+   ]
+  },
+  {
+   "id": "s77",
+   "section": "india",
+   "headline": "Government sets up a centre for AI and cybersecurity startups",
+   "summary": "MeitY and STPI are setting up the IGNITE Centre to support young companies.",
+   "why_it_matters": "More government help for Indian AI startups.",
+   "label": "Single outlet",
+   "score": 23,
+   "published": "2026-12-17T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "AI E News digest, 17 Dec",
+     "url": "https://aienews.org/digest/2026-12-17/",
+     "kind": "digest"
+    }
+   ]
+  }
+ ],
+ "feeds": [
+  {
+   "name": "AI E News digest, 16 Dec",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "AI E News digest, 17 Dec",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "AI News Brief",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "AI TLDR",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "AI Weekly, 16 Dec",
+   "ok": true,
+   "items": 17
+  },
+  {
+   "name": "ANI",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Analytics India Magazine",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Anthropic",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "BBC",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Bloomberg",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "BusinessLine",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "CNBC",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Crosswalk deals",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "Crypto Briefing",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "European Commission",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Forbes",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Fortune",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Google",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Philadelphia Inquirer",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Reuters",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "SixSix AI briefing",
+   "ok": true,
+   "items": 6
+  },
+  {
+   "name": "Tech Funding News",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "TechCrunch",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "The Defiant",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "The Hindu",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "The Information",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "The Neuron, 15 Dec",
+   "ok": true,
+   "items": 16
+  },
+  {
+   "name": "The Neuron, 16 Dec",
+   "ok": true,
+   "items": 16
+  },
+  {
+   "name": "The Print",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Unite AI",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Wall Street Journal",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Washington Post",
+   "ok": true,
+   "items": 1
+  }
+ ]
+}

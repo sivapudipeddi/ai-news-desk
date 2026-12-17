@@ -1,0 +1,44 @@
+[
+ {
+  "name": "qcode.cc release tracker",
+  "url": "https://qcode.cc/en/ai-model-releases-december-2026",
+  "kind": "press",
+  "weight": 2
+ },
+ {
+  "name": "MarketingProfs AI Update",
+  "url": "https://www.marketingprofs.com/opinions/2026/56501/ai-update-december-11-2026-ai-news-and-views-from-the-past-week",
+  "kind": "press",
+  "weight": 2
+ },
+ {
+  "name": "InformationWeek",
+  "url": "https://informationweek.com/machine-learning-ai/the-week-of-dec-7-11-what-happened-what-matters-what-s-next",
+  "kind": "press",
+  "weight": 2
+ },
+ {
+  "name": "AI Agents Directory",
+  "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-december-7-2026",
+  "kind": "press",
+  "weight": 2
+ },
+ {
+  "name": "aifunding.me",
+  "url": "https://aifunding.me/roundups/december-2026",
+  "kind": "press",
+  "weight": 2
+ },
+ {
+  "name": "FourWeekMBA",
+  "url": "https://fourweekmba.com/ai-rules-this-week-5-moves-in-4-days-from-sb-27-to-the-uk/",
+  "kind": "press",
+  "weight": 2
+ },
+ {
+  "name": "The Robot Report",
+  "url": "https://www.therobotreport.com/category/robots-platforms/humanoids/",
+  "kind": "press",
+  "weight": 2
+ }
+]
